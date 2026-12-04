@@ -1,84 +1,47 @@
 # Gema Miguel
-## Desarrolladora Web Full Stack Junior
+### Desarrolladora Full Stack Junior · Java · Spring Boot · Vue
 
-Finalizando el CFGS en Desarrollo de Aplicaciones Web (DAW) y he completado un programa intensivo Full Stack en Factoría F5 junto a Capgemini.
+Finalizando el CFGS en Desarrollo de Aplicaciones Web (DAW) y formada en el programa intensivo Full Stack de Factoría F5 junto a Capgemini.
 
-Mi trayectoria previa en gestión de equipos, optimización de procesos y resolución de incidencias me ha permitido desarrollar una sólida capacidad analítica, organizativa y de adaptación a diferentes entornos. Actualmente aplico estas competencias al desarrollo de software, con especial atención a la calidad del código, el testing y las buenas prácticas.
+Vengo de una trayectoria profesional en coordinación de equipos, organización de procesos y resolución de incidencias. Hoy aplico esa experiencia al software: trabajo de forma ordenada, cuido la calidad del código y el testing, y me integro con facilidad en equipos que trabajan con Scrum.
 
-<br>
-
-**Stack principal**  
-Java 21 · Spring Boot · Angular · Vue.js · TypeScript · JavaScript · MySQL · Git  
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,vue,ts,js,mysql,git" height="38" alt="Stack Principal" />
-</a>
+**Busco mi primera oportunidad como desarrolladora Full Stack Junior.**
 
 ---
 
-## Tecnologías y herramientas
+## Stack
 
-### Frontend
-HTML5 · CSS3 · JavaScript · TypeScript · Angular · Vue.js · Tailwind CSS · Sass  
-[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,vue,tailwind,sass)](https://skillicons.dev)
+**Principal**  
+Java 21 · Spring Boot · Vue.js · JavaScript · MySQL · Docker · Git  
 
-### Backend
-Java 21 · Spring Boot · Node.js · Express · Maven · APIs REST  
-[![Backend Skills](https://skillicons.dev/icons?i=java,spring,nodejs,express,maven)](https://skillicons.dev)
+[![Stack principal](https://skillicons.dev/icons?i=java,spring,vue,js,mysql,docker,git)](https://skillicons.dev)
 
-### Bases de datos
-MySQL · MariaDB · PostgreSQL · MongoDB · SQL  
-[![Database Skills](https://skillicons.dev/icons?i=mysql,maria,postgres,mongodb)](https://skillicons.dev)
+**También he trabajado con**  
+Angular · TypeScript · Tailwind CSS · HTML5 · CSS3  
 
-### Testing y calidad
-JUnit 5 · Vitest · Playwright · JaCoCo  
-[![Testing Skills](https://skillicons.dev/icons?i=vitest)](https://skillicons.dev)
-- Testing unitario · Testing End-to-End (E2E) · Cobertura de código
+[![Otras tecnologías](https://skillicons.dev/icons?i=angular,ts,tailwind,html,css)](https://skillicons.dev)
 
-### Arquitectura y buenas prácticas
--  **Arquitectura:** MVC · Cliente-Servidor · Componentes reutilizables
--  **Paradigmas & Principios:** Programación Orientada a Objetos (POO) · Principios SOLID · Clean Code
--  **Diseño:** Diagramas UML · Modelado relacional
-
-### Herramientas y entorno
-Git · GitHub · VS Code · IntelliJ IDEA · Postman · Docker · Figma · Jira  
-[![Tools Skills](https://skillicons.dev/icons?i=git,github,vscode,idea,postman,docker,figma)](https://skillicons.dev)
-- **Metodologías:** Git Flow · Scrum · Metodologías ágiles
+**Testing:** JUnit 5 · Mockito · Testcontainers · JaCoCo · Vitest · Playwright  
+**Seguridad:** Spring Security · JWT · BCrypt  
+**Herramientas:** IntelliJ IDEA · VS Code · Postman · Figma · Jira  
+**Metodologías y buenas prácticas:** Scrum · Git Flow · Conventional Commits · POO · SOLID · TDD
 
 ---
 
 ## Proyectos destacados
 
-*(Ver proyectos fijados en el perfil para más detalle)*
-
 | Proyecto | Descripción | Tecnologías | Enlaces |
 | :--- | :--- | :--- | :---: |
-| **Sumando Capacidades** | Aplicación web Full Stack para la gestión integral de una ONG. | `Angular` · `Spring Boot` · `Java` · `MariaDB` | [Repositorio](https://github.com/gmp395/sumando-capacidades) · [Demo](https://gmp395.github.io/sumando-capacidades/) |
-| **Mi Diario — Inside Out** | Aplicación de consola Java (MVC, SOLID, 70%+ cobertura de test). | `Java 21` · `Maven` · `JUnit 5` · `JaCoCo` | [Repositorio](https://github.com/gmp395/inside-out) |
-| **Calculadora Multifuncional** | Web app modular con conversor de divisas y clima en tiempo real. | `Vue 3` · `Pinia` · `Axios` · `Vitest` | [Repositorio](https://github.com/gmp395/calculadora-multifuncional) · [Demo](https://gmp395.github.io/calculadora-multifuncional/) |
-| **Employee Dashboard** | Panel interactivo de gestión de empleados con JS vanilla. | `JavaScript` · `Fetch API` · `LocalStorage` | [Repositorio](https://github.com/gmp395/employee-dashboard) · [Demo](https://gmp395.github.io/employee-dashboard/) |
-
----
-
-## Sobre mí
-
-Mi trayectoria previa en entornos multidisciplinares me ha permitido consolidar competencias clave en organización de equipos, digitalización de procesos, formación y resolución de incidencias. 
-
-Actualmente traslado ese perfil analítico al desarrollo web, priorizando la mantenibilidad del código, commits atómicos, testing continuo y dinámicas colaborativas bajo metodologías Scrum.
-
----
-
-## Actualmente
-
-- Finalizando el CFGS en Desarrollo de Aplicaciones Web (Linkia FP).
-- Programa de especialización Full Stack en Factoría F5 & Capgemini.
-- Profundizando en arquitectura backend con Spring Boot y testing avanzado.
+| **Miel Chende** | Web real para una explotación apícola familiar: catálogo, solicitudes de pedido y panel de administración. Proyecto final individual. | `Vue 3` · `Spring Boot` · `Spring Security` · `MySQL` · `Testcontainers` · `Playwright` | [Frontend](https://github.com/gmp395/mielchende-frontend) · [Backend](https://github.com/gmp395/mielchende-backend) |
+| **Goxu** | Web de un restaurante asturiano con pedidos y paneles por rol. Proyecto en equipo de seis personas con Scrum: desarrollé contacto, ofertas y eventos, desde la API hasta la interfaz. | `Spring Boot` · `JWT` · `MySQL` · `Vue 3` · `Tailwind CSS` | [Backend](https://github.com/gmp395/restaurant-goxu-backend) · [Frontend](https://github.com/gmp395/restaurant-goxu-frontend) |
+| **Sumando Capacidades** | Aplicación para gestionar una entidad de apoyo a personas con discapacidad. Proyecto de fin de grado del CFGS DAW, en equipo de dos. | `Angular` · `Spring Boot` · `MariaDB` | [Repositorio](https://github.com/gmp395/sumando-capacidades) · [Demo](https://gmp395.github.io/sumando-capacidades/) |
+| **Mi Diario — Inside Out** | Aplicación de consola con arquitectura MVC, principios SOLID y más del 70 % de cobertura de tests. | `Java 21` · `Maven` · `JUnit 5` · `JaCoCo` | [Repositorio](https://github.com/gmp395/inside-out) |
+| **Calculadora Multifuncional** | Aplicación modular con calculadora, conversor de divisas y el tiempo en tiempo real a través de APIs externas. | `Vue 3` · `Pinia` · `Axios` · `Vitest` | [Repositorio](https://github.com/gmp395/calculadora-multifuncional) · [Demo](https://gmp395.github.io/calculadora-multifuncional/) |
+| **Kata RPG Combat** | Sistema de combate de un juego de rol desarrollado con TDD en cinco iteraciones (rojo, verde, refactor). | `Java 21` · `JUnit 5` · `TDD` | [Repositorio](https://github.com/gmp395/ex-kata-java-tdd-RPG-Combat) |
 
 ---
 
 ## Contacto
 
-**Oviedo (Asturias), España**
-
--  [LinkedIn](https://www.linkedin.com/in/gmp395)
--  [GitHub](https://github.com/gmp395)
+📍 Oviedo (Asturias), España  
+[LinkedIn](https://www.linkedin.com/in/gmp395) · [gmp395@gmail.com](mailto:gmp395@gmail.com)
